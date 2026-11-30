@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hannah Sullivan | Photography</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="pages.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="title-row">
+        <a class="name" href="#sports">HANNAH SULLIVAN</a>
+        <span class="tagline">PHOTOGRAPHY</span>
+      </div>
+      <nav>
+        <a href="#nature">NATURE</a>
+        <a href="#sports">SPORTS</a>
+        <a href="#performance">PERFORMANCE ARTS</a>
+        <a href="#portraits">PORTRAITS</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </header>
+
+    <main>
+      <div id="gallery"></div>
+      <p id="status" role="status"></p>
+
+      <!-- ABOUT: replace the lorem ipsum with your own words -->
+      <section id="about" class="text-page" hidden>
+        <div class="about-grid">
+          <!-- Your picture: save it as images/about.jpg -->
+          <figure class="portrait">
+            <img id="about-photo" alt="Hannah Sullivan" hidden>
+            <span id="about-placeholder">Add your photo:<br>images/about.jpg</span>
+          </figure>
+          <div>
+            <h1>About</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <a class="button" href="#contact">GET IN TOUCH</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="text-page" hidden>
+        <div class="contact-grid">
+          <div>
+            <h1>Contact</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio, praesent libero sed cursus ante dapibus diam.</p>
+
+            <h2>EMAIL</h2>
+            <p>
+              <a href="mailto:Hannah.sullivan.photography@gmail.com">Hannah.sullivan.photography@gmail.com</a><br>
+              <span id="copy-status" role="status"></span>
+            </p>
+
+            <h2>INSTAGRAM</h2>
+            <!-- Paste your two profile links inside the href quotes below -->
+            <p>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Sports photography &#8599;</a><br>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Nature photography &#8599;</a>
+            </p>
+          </div>
+
+          <form id="contact-form">
+
+            <label for="cf-subject">SUBJECT</label>
+            <input id="cf-subject" name="subject" required maxlength="150">
+
+            <label for="cf-message">MESSAGE</label>
+            <textarea id="cf-message" name="message" rows="7" required maxlength="1500"></textarea>
+
+            <button type="submit" class="button">WRITE EMAIL</button>
+            
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Full size photo" tabindex="-1" hidden>
+    <img id="lightbox-img" alt="">
+    <span id="lightbox-label"></span>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="pages.js"></script>
+</body>
+</html>

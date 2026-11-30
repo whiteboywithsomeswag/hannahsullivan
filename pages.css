@@ -1,0 +1,65 @@
+/* About and Contact pages */
+#about, #contact { max-width: none; padding: 12px 0 40px; }
+.about-grid, .contact-grid { display: grid; gap: 48px; align-items: start; }
+.about-grid { grid-template-columns: 5fr 6fr; }
+.contact-grid { grid-template-columns: 1fr 1fr; }
+.text-page p { margin-bottom: 16px; font-size: 15px; overflow-wrap: anywhere; }
+.text-page h2 { font-size: 12px; color: #333; margin: 28px 0 6px; }
+.text-page a:not(.button) { color: #333; text-underline-offset: 3px; }
+
+.portrait {
+  display: grid;
+  place-items: center;
+  min-height: 200px;
+  background: #d8d8d8;
+  text-align: center;
+  font-size: 12px;
+}
+.portrait img { display: block; width: 100%; height: auto; }
+.portrait:has(#about-placeholder[hidden]) { background: none; min-height: 0; }
+.portrait:has(#about-placeholder:not([hidden])) { aspect-ratio: 4 / 5; }
+
+label { display: block; font-size: 12px; margin-bottom: 6px; }
+input, textarea {
+  display: block;
+  width: 100%;
+  margin-bottom: 18px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 16px;        /* stops phones zooming in when typing */
+  color: #222;
+  background: #f6f6f6;
+  border: 1px solid #ccc;
+}
+textarea { resize: vertical; }
+input:focus, textarea:focus { outline: 2px solid #333; outline-offset: 0; }
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  font: inherit;
+  font-size: 12px;
+  text-decoration: none;
+  color: #ebebeb;
+  background: #222;
+  border: 1px solid #222;
+  cursor: pointer;
+  transition: background .2s, color .2s;
+}
+.button:hover { color: #222; background: transparent; }
+.text-button {
+  padding: 0;
+  font: inherit;
+  font-size: 12px;
+  color: #666;
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+#copy-status { font-size: 12px; margin-left: 8px; }
+.text-page .note { margin-top: 12px; font-size: 12px; }
+
+@media (max-width: 700px) {
+  .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 28px; }
+}
